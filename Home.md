@@ -46,4 +46,3 @@ _**QA:** Jan Liria_
 * [5. Art](https://github.com/francesctr4/Motorwheel-Studios/wiki/5.-Art)
 
 * [References](https://github.com/francesctr4/Motorwheel-Studios/wiki/References)
-
