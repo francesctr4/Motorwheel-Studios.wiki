@@ -18,7 +18,20 @@ It's a sports arcade game that consists of two players versus each other (or a p
 
 ## Members
 
-(Members)
+Management: Mario García
+GitHub: mariogs5 
+
+Code: Francesc Teruel
+GitHub: francesctr4 
+
+Art/Design: Víctor Gil
+GitHub: Ludo-pixel 
+
+Art/Design: Joel Maldonado
+GitHub: Neffyer 
+
+QA: Jan Liria
+GitHub: J4N3T3 
 
 ## Index
 
