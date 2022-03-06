@@ -47,6 +47,3 @@ _**QA:** Jan Liria_
 
 * [References](https://github.com/francesctr4/Motorwheel-Studios/wiki/References)
 
-
-
-HOLAAA
