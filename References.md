@@ -10,3 +10,7 @@ https://www.winkawaks.org
 
 Emulator's ROM:
 https://www.winkawaks.org/roms/neogeo/wjammers.htm
+
+https://en.wikipedia.org/wiki/Windjammers_(video_game)
+
+https://en.wikipedia.org/wiki/Neo_Geo
