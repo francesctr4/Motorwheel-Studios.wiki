@@ -18,19 +18,19 @@ It's a sports arcade game that consists of two players versus each other (or a p
 
 ## Members
 
-Management: Mario García
+_**Management:** Mario García_
 * GitHub: mariogs5 
 
-Code: Francesc Teruel
+_**Code:** Francesc Teruel_
 * GitHub: francesctr4 
 
-Art/Design: Víctor Gil
+_**Art/Design:** Víctor Gil_
 * GitHub: Ludo-pixel 
 
-Art/Design: Joel Maldonado
+_**Art/Design:** Joel Maldonado_
 * GitHub: Neffyer 
 
-QA: Jan Liria
+_**QA:** Jan Liria_
 * GitHub: J4N3T3 
 
 ## Index
