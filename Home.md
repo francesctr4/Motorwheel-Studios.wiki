@@ -35,7 +35,7 @@ _**QA:** Jan Liria_
 
 ## Index
 
-* 1.General Analysis
+* [1.General Analysis](https://github.com/francesctr4/Motorwheel-Studios/wiki/1.-General-Analysis)
 * 2.Design
 * 3.UI
 * 4.Audio
