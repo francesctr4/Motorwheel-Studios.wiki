@@ -1,4 +1,4 @@
-## Information and resource
+## Information and resources
 
 * https://en.wikipedia.org/wiki/Windjammers_(video_game)
 
