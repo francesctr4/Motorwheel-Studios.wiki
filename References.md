@@ -2,7 +2,7 @@
 
 > Return [Home](https://github.com/francesctr4/Motorwheel-Studios/wiki)
 
-Information and recource:
+Information and resource:
 https://en.wikipedia.org/wiki/Windjammers_(video_game)
 
 NEO GEO's Emulator:
