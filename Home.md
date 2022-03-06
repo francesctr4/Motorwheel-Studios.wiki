@@ -14,7 +14,7 @@ Windjammers was released in 1994 by DataEast on the NEO GEO console and arcade s
 
 It's a sports arcade game that consists of two players versus each other (or a player vs the CPU) in a 2 dimensional field, similar to air hockey or the famous video game Pong, from which they take its mechanics. However, this game brings more movement freedom to the player and new mechanics such as the special throws or movable obstacles throughout the court. 
 
-!(https://64.media.tumblr.com/a91a08501b2815b6b3464cc4e2f66ac4/tumblr_o6vrotbjXh1u6jjy9o1_400.gifv)
+!(https://64.media.tumblr.com/a91a08501b2815b6b3464cc4e2f66ac4/tumblr_o6vrotbjXh1u6jjy9o1_400.gif)
 
 ## Members
 
