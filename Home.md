@@ -19,7 +19,7 @@ It's a sports arcade game that consists of two players versus each other (or a p
 ## Members
 
 _**Management:** Mario García_
-* **GitHub:** mariogs5 
+* **GitHub:** [mariogs5](https://github.com/mariogs5)
 
 _**Code:** Francesc Teruel_
 * **GitHub:** francesctr4 
