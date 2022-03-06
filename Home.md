@@ -35,9 +35,9 @@ _**QA:** Jan Liria_
 
 ## Index
 
-* [1. General Analysis](https://github.com/francesctr4/Motorwheel-Studios/wiki/1.-General-Analysis)
-* [2. Design](https://github.com/francesctr4/Motorwheel-Studios/wiki/2.-Design)
-* [3. User Interface](https://github.com/francesctr4/Motorwheel-Studios/wiki/3.-User-Interface)
-* [4. Audio](https://github.com/francesctr4/Motorwheel-Studios/wiki/4.-Audio)
-* [5. Art](https://github.com/francesctr4/Motorwheel-Studios/wiki/5.-Art)
+* [General Analysis](https://github.com/francesctr4/Motorwheel-Studios/wiki/1.-General-Analysis)
+* [Design](https://github.com/francesctr4/Motorwheel-Studios/wiki/2.-Design)
+* [User Interface](https://github.com/francesctr4/Motorwheel-Studios/wiki/3.-User-Interface)
+* [Audio](https://github.com/francesctr4/Motorwheel-Studios/wiki/4.-Audio)
+* [Art](https://github.com/francesctr4/Motorwheel-Studios/wiki/5.-Art)
 * [References](https://github.com/francesctr4/Motorwheel-Studios/wiki/References)
