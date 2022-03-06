@@ -1,6 +1,6 @@
 # Motorwheel Studios | Project I: Windjammers
 
-(Studio logo)
+_Motorwheel Studios logo_
 
 ## Game Title
 
