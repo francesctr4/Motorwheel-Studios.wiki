@@ -1,0 +1,1 @@
+This project is a Windjammers Tribute. We don't own any of the information or images of this wiki. Windjammers and all the content used for the wiki is property of Data East. Every piece of content showed here can be freely used by anyone for non-commercial projects.
