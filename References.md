@@ -2,8 +2,6 @@ Information and resource:
 
 https://en.wikipedia.org/wiki/Windjammers_(video_game)
 
-https://en.wikipedia.org/wiki/Windjammers_(video_game)
-
 https://en.wikipedia.org/wiki/Neo_Geo
 
 NEO GEO's Emulator:
