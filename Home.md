@@ -17,6 +17,3 @@
 ## Index
 
 (Index)
-
-
-> Return Home
