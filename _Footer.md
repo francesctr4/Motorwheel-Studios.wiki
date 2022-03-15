@@ -6,6 +6,6 @@ Most of the information and sprites showed in this wiki have been gathered coope
 
 [Atlas Games](https://github.com/xaita/Atlas-Studio)
 
-[Ñontendo](https://github.com/PauFusco/Nontendo)
+[Nontendo](https://github.com/PauFusco/Nontendo)
 
-[I Was Hiding STUDIOS](https://github.com/Historn/Project-1/wiki)
+[IWasHidingStudios](https://github.com/Historn/Project-1/wiki)
