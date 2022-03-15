@@ -1,5 +1,7 @@
 # Motorwheel Studios | Project I: Windjammers
 
+![Motorwheel Studios logo](https://user-images.githubusercontent.com/99948892/158451694-d18fdcba-e556-4a6a-ad0c-627a61d4dec6.png)
+
 _Motorwheel Studios logo_
 
 ## Game Title
