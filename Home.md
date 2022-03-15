@@ -20,6 +20,8 @@ It's a sports arcade game that consists of two players versus each other (or a p
 
 ## Members
 
+_Team photo_
+
 _**Management:** Mario García_
 * **GitHub:** [mariogs5](https://github.com/mariogs5)
 
