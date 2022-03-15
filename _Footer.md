@@ -3,6 +3,9 @@ This project is a Windjammers Tribute. We don't own any of the information, game
 Most of the information and sprites showed in this wiki have been gathered cooperatively with other teams making the same project as us: Windjammers. You can check their wikis down below:
 
 [Piojo Games](https://github.com/PauM4/Windjammers)
+
 [Atlas Games](https://github.com/xaita/Atlas-Studio)
+
 [Ñontendo](https://github.com/PauFusco/Nontendo)
+
 [I Was Hiding STUDIOS](https://github.com/Historn/Project-1/wiki)
