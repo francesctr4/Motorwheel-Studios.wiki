@@ -22,19 +22,19 @@ It's a sports arcade game that consists of two players versus each other (or a p
 
 _Team photo_
 
-_**Management:** Mario García_
-* **GitHub:** [mariogs5](https://github.com/mariogs5)
+_**Management:** Víctor Gil_
+* **GitHub:** [Ludo-pixel](https://github.com/Ludo-pixel)
 
 _**Code:** Francesc Teruel_
 * **GitHub:** [francesctr4](https://github.com/francesctr4)
 
-_**Art/Design:** Víctor Gil_
-* **GitHub:** [Ludo-pixel](https://github.com/Ludo-pixel)
+_**QA:** Mario García_
+* **GitHub:** [mariogs5](https://github.com/mariogs5)
 
 _**Art/Design:** Joel Maldonado_
 * **GitHub:** [Neffyer](https://github.com/Neffyer)
 
-_**QA:** Jan Liria_
+_**Art/Design:** Jan Liria_
 * **GitHub:** [J4N3T3](https://github.com/J4N3T3)
 
 ## Index
