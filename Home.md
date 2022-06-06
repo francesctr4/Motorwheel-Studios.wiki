@@ -20,6 +20,9 @@ It's a sports arcade game that consists of two players versus each other (or a p
 
 ## Members
 
+![Motorwheel Studios Team](https://user-images.githubusercontent.com/99948892/172225435-8e231af2-b646-4a8f-8b29-909033b32cd3.jpg)
+![Regular show](https://user-images.githubusercontent.com/99948892/172225533-f76faed7-549b-4d0d-a268-37f4f18fce6b.jpg)
+
 _Team photo_
 
 _**Management:** Víctor Gil_
